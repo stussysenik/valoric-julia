@@ -1,0 +1,10 @@
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+/dev/
+/data/*.db
+/data/*.db-journal
+/data/*.db-wal
+/data/*.db-shm
+/bin/
+/manifest.toml
