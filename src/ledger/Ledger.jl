@@ -166,7 +166,7 @@ end
 
 function read_event(line::String)
     o = JSON3.read(line)
-    action = decode_act(o["action"])
+    action = _decode_act(o["action"])
     LedgerEvent(action=action, parent=String(o["parent"]), tick=Int(o["tick"]), hash=String(o["hash"]))
 end
 

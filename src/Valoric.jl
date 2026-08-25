@@ -24,12 +24,14 @@ include("ir/Ser.jl")
 include("ir/Parse.jl")
 include("eval/Eval.jl")
 include("ledger/Ledger.jl")
+include("gen/Gen.jl")
 
 using .IrTypes
 using .Ser
 using .Parse
 using .Eval
 using .Ledger
+using .Gen
 
 export App, Node, Cell, NodeKind, JVal, IrExpr, Fn, ActionData, Refusal,
        EdgeData, ChildEntry, Path, Pred, AField, RecField, Gate
@@ -57,5 +59,8 @@ export LedgerEvent, Version, Creation,
        create_creation, append_event, commit_version, read_events,
        read_rt, rebuild_rt, verify_chain, head_hash, events_head_hash,
        record
+# gen
+export Seed, World, GenRng, gen_app, seed_from_string, world, emit_emitter,
+       gen_int, gen_float, next
 
 end

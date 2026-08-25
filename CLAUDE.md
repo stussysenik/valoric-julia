@@ -108,6 +108,43 @@ that is never the same twice) → investment (tune a param, save a seed, share a
 link). The evaluator's immutable `Rt` makes every step replayable and every
 investment recoverable — the ledger is the moat and the retention hook.
 
+**The emitter is the center.** An emitter is a generative source: seed + rules →
+a stream of bodies/worlds. The GUI is built *around* emitters — every screen is a
+grid of emitter blocks. The attention mechanism (microinteractions) wraps the
+emitter: a spawn blooms from the emitter block, a burst ripples outward, so the
+eye always traces back to the source. Power users stack emitters; beginners get
+one. The emitter is the noun the whole interface is organized around.
+
+**Verified view — what you see is the ledger.** The canvas and every block render
+the *verified* projection of the IR + ledger state, never a placeholder or a
+half-wired draft. "Displayed = ready" is a honesty guarantee: the pixels are a
+proof, not a promise. The hash DAG means the view can be audited; a block shows
+its verification state (clean / torn) as a single hairline mark. No loading
+spinners, no "syncing" — the fold is local and instant, or it isn't shown.
+
+**Ownable blocks, billboard logic — it costs money.** Every DOM block is a space
+that can be owned, like a billboard: you claim an emitter block, you own its
+output and its stream. Owning a block costs money (the chargeable seam) — rent a
+billboard, buy an emitter slot, lease a corner of the grid. The ledger records
+ownership; the block renders the owner's mark. Empty blocks are the marketplace;
+a full grid is a valuable surface. This is the revenue model made spatial: screen
+real estate is finite, ownable, and priced — advertising logic applied to the
+app's own canvas, never a third-party ad network.
+
+**Command grammar: Cmd/Ctrl+0–6.** Seven top-level commands, one keystroke each,
+no nesting, no menus: `0` focus search, `1` new emitter, `2` play/pause, `3` step,
+`4` save version, `5` share link, `6` deploy/own block. The number row is the
+whole command surface; everything else is a microinteraction or a search result.
+Pointer equivalents exist (the 60/30 control strip), but the number row is the
+fast path and the A11y anchor.
+
+**Fuzzy search is the front door.** The entry surface is a single fuzzy search
+box (Cmd+0). Type a seed, an emitter name, a block owner, a command — fuzzy
+match ranks results by relevance, forgiving typos and gaps. A child types what
+they remember; a power user types `emt grv` and lands on the gravity emitter.
+Search is the universal navigator: no tree to traverse, no mode to be in. The
+index is the IR + ledger (everything is searchable because everything is data).
+
 ## Build laws
 
 - **Surgical minimalism.** Every line/token justified or absent. No scaffolding,
